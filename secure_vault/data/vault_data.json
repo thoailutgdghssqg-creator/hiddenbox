@@ -1,0 +1,25 @@
+{
+  "salt": "5388b9ac5a049bc755944d757644dad9",
+  "password_hash": "317d039473df17a186533cd752a569d54dde717d639cd2c93b396b9d4e7efd94",
+  "ecc_public_key": "(0, 22)",
+  "credentials": [
+    {
+      "id": 1,
+      "title": "SQL",
+      "account": "Cherry",
+      "password": "123456",
+      "ciphertext": "dea0cb997b78",
+      "iv": "eeace4e26c2055c598ab99b1",
+      "tag": "663b97469e189cb0d350a8f86695f43d"
+    },
+    {
+      "id": 2,
+      "title": "QQ",
+      "account": "3199275167",
+      "password": "8318hcr302418",
+      "ciphertext": "abdb718516d85f4556847b6ff1",
+      "iv": "7acdf8b7f2d90241c0466979",
+      "tag": "712a802db435a6ed173b5d34513bf994"
+    }
+  ]
+}
